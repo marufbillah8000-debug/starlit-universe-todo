@@ -3,7 +3,7 @@ import { useState, useEffect } from 'react'
 import axios from 'axios'
 import './App.css'
 
-const API = 'http://localhost:5000/todos'
+const API = 'https://starlit-universe-todo.onrender.com/todos'
 
 function App() {
   const [todos, setTodos] = useState([])
